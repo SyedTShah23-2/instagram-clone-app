@@ -1,4 +1,4 @@
-# ios102-lab2-spring25
+# ios102-lab2-fall25
 
 
 Submitted by: **Syed Shah*
